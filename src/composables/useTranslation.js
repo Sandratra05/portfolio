@@ -7,7 +7,7 @@ const translations = {
     // Navbar
     nav: {
       about: 'À propos',
-      education: 'Formation',
+      education: 'Parcours',
       projects: 'Projets',
       techs: 'Technologies',
       contact: 'Contact',
@@ -31,11 +31,23 @@ const translations = {
     // Education
     education: {
       label: 'Parcours',
-      title: 'Formation',
-      subtitle: 'Mon parcours académique',
+      title: 'Formation et expérience professionnelle',
+      subtitle: 'Mon parcours académique et professionnel',
       status: {
         completed: 'Terminé',
         current: 'En cours'
+      },
+      master: {
+        period: '2026 - présent',
+        degree: 'Master 1 en Informatique',
+        details: 'Master 1 à l\'IT University.',
+        school: 'IT University'
+      },
+      internship: {
+        period: 'Stage',
+        role: 'Stagiaire Développeur Fullstack',
+        details: 'Stage de 3 pour concevoir et développer une application de gestion des rendez-vous.',
+        company: 'Autoparts Madagascar'
       },
       baccalaureate: {
         period: '2023',
@@ -46,7 +58,7 @@ const translations = {
       license: {
         period: '2023 - 2026',
         degree: 'Licence en Informatique',
-        details: 'Formation en cours, orientée développement logiciel et web.',
+        details: 'Orientée développement logiciel et web.',
         school: 'IT University'
       }
     },
@@ -102,7 +114,7 @@ const translations = {
     // Navbar
     nav: {
       about: 'About',
-      education: 'Education',
+      education: 'Background',
       projects: 'Projects',
       techs: 'Technologies',
       contact: 'Contact',
@@ -126,11 +138,23 @@ const translations = {
     // Education
     education: {
       label: 'Background',
-      title: 'Education',
-      subtitle: 'My academic background',
+      title: 'Education and professional experience',
+      subtitle: 'My academic and professional background',
       status: {
         completed: 'Completed',
         current: 'Ongoing'
+      },
+      master: {
+        period: '2026 - present',
+        degree: 'Master\'s Degree in Computer Science',
+        details: 'First-year master at IT University.',
+        school: 'IT University'
+      },
+      internship: {
+        period: 'Professional internship',
+        role: 'Fullstack developer Intern',
+        details: 'A 3-month internship to design and develop an appointment management application.',
+        company: 'Autoparts Madagascar'
       },
       baccalaureate: {
         period: '2023',
@@ -141,7 +165,7 @@ const translations = {
       license: {
         period: '2023 - 2026',
         degree: 'Bachelor\'s Degree in Computer Science',
-        details: 'Ongoing program focused on software and web development.',
+        details: 'Program focused on software and web development.',
         school: 'IT University'
       }
     },
