@@ -5,22 +5,56 @@
     <p>{{ t('education.subtitle') }}</p>
 
     <div class="education-timeline">
-
+      <article class="education-item">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="education-card">
+          <img class="education-image" :src="ituLogo" alt="" aria-hidden="true" />
+          <div class="education-content">
+            <div class="education-top">
+              <div class="education-period">{{ t('education.master.period') }}</div>
+              <span class="education-status current">{{ t('education.status.current') }}</span>
+            </div>
+            <h3>{{ t('education.master.degree') }}</h3>
+            <p>{{ t('education.master.details') }}</p>
+            <div class="education-school">{{ t('education.master.school') }}</div>
+          </div>
+        </div>
+      </article>
         <article class="education-item">
         <div class="timeline-dot" aria-hidden="true"></div>
         <div class="education-card">
+          <img class="education-image" :src="autopartsLogo" alt="" aria-hidden="true" />
+          <div class="education-content">
+            <div class="education-top">
+              <div class="education-period">{{ t('education.internship.period') }}</div>
+              <span class="education-status">{{ t('education.status.completed') }}</span>
+            </div>
+            <h3>{{ t('education.internship.role') }}</h3>
+            <p>{{ t('education.internship.details') }}</p>
+            <div class="education-school">{{ t('education.internship.company') }}</div>
+          </div>
+          </div>
+        </article>
+        <article class="education-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="education-card">
+            <img class="education-image" :src="ituLogo" alt="" aria-hidden="true" />
+            <div class="education-content">
             <div class="education-top">
             <div class="education-period">{{ t('education.license.period') }}</div>
-            <span class="education-status current">{{ t('education.status.current') }}</span>
+            <span class="education-status completed">{{ t('education.status.completed') }}</span>
             </div>
             <h3>{{ t('education.license.degree') }}</h3>
             <p>{{ t('education.license.details') }}</p>
             <div class="education-school">{{ t('education.license.school') }}</div>
+          </div>
         </div>
         </article>
       <article class="education-item">
         <div class="timeline-dot" aria-hidden="true"></div>
         <div class="education-card">
+          <img class="education-image" :src="graduationImage" alt="" aria-hidden="true" />
+          <div class="education-content">
           <div class="education-top">
             <div class="education-period">{{ t('education.baccalaureate.period') }}</div>
             <span class="education-status">{{ t('education.status.completed') }}</span>
@@ -28,6 +62,7 @@
           <h3>{{ t('education.baccalaureate.degree') }}</h3>
           <p>{{ t('education.baccalaureate.details') }}</p>
           <div class="education-school">{{ t('education.baccalaureate.school') }}</div>
+          </div>
         </div>
       </article>
     </div>
@@ -36,6 +71,9 @@
 
 <script setup>
 import { useTranslation } from '../composables/useTranslation'
+import ituLogo from '../assets/images/logo-itu.webp'
+import autopartsLogo from '../assets/images/LOGO.png'
+import graduationImage from '../assets/images/graduation.png'
 
 const { t } = useTranslation()
 </script>
@@ -107,12 +145,26 @@ const { t } = useTranslation()
 }
 
 .education-card {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  align-items: center;
+  gap: 1.25rem;
   background: var(--color-surface);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-lg);
   padding: 1.25rem 1.35rem;
   box-shadow: var(--shadow-sm);
   transition: all var(--transition-fast);
+}
+
+.education-image {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+}
+
+.education-content {
+  min-width: 0;
 }
 
 .education-item:hover .education-card {
@@ -193,6 +245,13 @@ const { t } = useTranslation()
 
   .education-card {
     padding: 1rem;
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .education-image {
+    width: 56px;
+    height: 56px;
   }
 
   .education-top {
