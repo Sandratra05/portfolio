@@ -46,7 +46,7 @@ const translations = {
       internship: {
         period: 'Stage',
         role: 'Stagiaire Développeur Fullstack',
-        details: 'Stage de 3 pour concevoir et développer une application de gestion des rendez-vous.',
+        details: 'Stage de 3 mois pour concevoir et développer une application de gestion des rendez-vous.',
         company: 'Autoparts Madagascar'
       },
       baccalaureate: {
